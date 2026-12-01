@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jieun Shin · JEN
+# Jieun Shin
 
 **사람을 위한 설계, 사람과 기술을 연결합니다.**
 
