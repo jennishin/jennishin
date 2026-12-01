@@ -6,7 +6,7 @@
 
 부산대학교 정보컴퓨터공학부 인공지능전공 · 지능형AI로봇 복수전공
 
-[Portfolio·포트폴리오](https://jennishin.github.io) · [Email](mailto:jinny1235@pusan.ac.kr)
+[Portfolio](https://jennishin.github.io) · [Email](mailto:jinny1235@pusan.ac.kr)
 
 </div>
 
