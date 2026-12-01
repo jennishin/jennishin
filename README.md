@@ -6,7 +6,7 @@
 
 부산대학교 정보컴퓨터공학부 인공지능전공 · 지능형AI로봇 복수전공
 
-[Portfolio](https://jennishin.github.io) · [Email](mailto:jinny1235@pusan.ac.kr)
+[Portfolio·포트폴리오](https://jennishin.github.io) · [Email](mailto:jinny1235@pusan.ac.kr)
 
 </div>
 
@@ -26,7 +26,6 @@
 | 03 | **[웨어러블 AI 엣지 컴퓨팅](https://github.com/jennishin/general-purpose-watch)** <br><sub>교내 비교과 프로그램 2등</sub> | ESP32S3 원형 디스플레이 운동 코치 | PM · 운동 동작 분류(Edge Impulse) | 5인 |
 | 04 | **[Techweek Robot](https://github.com/jennishin/techweek_robot)** <br><sub>Techweek 해커톤 2등</sub> | Webots 자율 탐색 로봇 | Planning — A* · Frontier 탐색 | 4인 |
 
-→ 자세한 내용은 [포트폴리오](https://jennishin.github.io)에서 볼 수 있어요.
 
 ### Tools
 
