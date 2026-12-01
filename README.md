@@ -31,11 +31,11 @@
 
 ### Tools
 
-**Design** Figma · Figma Make\n
-**Frontend** React Native · Expo\n
-**Backend** FastAPI · Supabase\n
-**AI / Embedded** Upstage Solar · Edge Impulse · ESP32S3 · Arduino\n
-**Robotics** Webots · Python\n
+**Design** Figma · Figma Make <br>
+**Frontend** React Native · Expo <br>
+**Backend** FastAPI · Supabase <br>
+**AI / Embedded** Upstage Solar · Edge Impulse · ESP32S3 · Arduino <br>
+**Robotics** Webots · Python <br>
 
 ### Also
 
